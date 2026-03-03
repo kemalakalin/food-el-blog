@@ -1,0 +1,151 @@
+/* 1. universal selector ile yazı rengini #3c373b yapınız */
+* {
+  color: #3c373b;
+  box-sizing: border-box; /* Figma düzenine sadık kalmak için eklendi */
+}
+
+body {
+  padding: 0px;
+  margin: 0px;
+  font-family: 'Roboto', sans-serif; /* Varsayılan font */
+}
+.hakkimizda-section  {
+  width: 750px;
+  margin: 0 auto;
+  display: block;
+
+}
+
+h1 {
+  font-family: 'Roboto Slab', serif;
+  margin: 20px 0;
+  /* 2. h1 için yazı karakteri büyüklüğünü 60px yapınız ve yazıyı ortalayınız*/
+  font-size: 60px;
+  text-align: center;
+}
+
+h2, h3, h4, h5, h6 {
+  font-family: 'Roboto Slab', serif;
+  margin-bottom: 0;
+  padding: 0 10px;
+  /* 3. yazı karakteri büyüklüğünü 30px yapınız ve resimlerin yazının içine girmesini engelleyiniz(clear)*/
+  font-size: 30px;
+  clear: both;
+}
+
+/* 4. sayfadaki tüm paragraflar için;
+- yazı büyüklüğü 16px
+- yazı karakteri Roboto
+- iç boşluklar 10px
+- satır yüksekliğini normal yüksekliğin %140'ı
+- dış boşluğu 0px yapınız
+*/
+p {
+  font-size: 16px;
+  font-family: 'Roboto', sans-serif;
+  padding: 10px;
+  line-height: 1.4; /* %140 */
+  margin: 0px;
+}
+
+img {
+  /* 5. kenarlarını 10px olarak yuvarlatınız ve genişliğini bulunduğu alanın tamamı(100%) yapınız*/
+  width: 100%;
+  border-radius: 10px;
+  display: block; /* Alt boşlukları engellemek için */
+}
+
+ul {
+  /* 6. iletişim bölümündeki bilgiler için;
+- üst alt dış boşluğu 0px, sol sağ dış boşluğu 10px olsun
+- listenin her elemanının solunda yuvarlak buton olmasın
+- listende girinti olmasın.
+- satır yüksekliğini normal yüksekliğin %150'si yapınız
+*/
+  margin: 0px 10px;
+  list-style-type: none;
+  padding: 0;
+  line-height: 1.5; /* %150 */
+}
+
+.left-img img {
+  /* 7. sadece metin ile arasına 20px dış boşluk ekleyiniz ve resmin yazının solunda olmasını sağlayınız. */
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 10px; /* Metinle alt hizayı korumak için opsiyonel */
+  width:250px; /* Örnek genişlik, Figma'ya göre güncellenebilir */
+}
+
+.right-img img {
+  /* 8. sadece metin ile arasına 20px dış boşluk ekleyiniz ve resmin yazının sağında olmasını sağlayınız. */
+  float: right;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  width: 150px;
+}
+
+.container {
+  /* 9. container class'ı için stil kurallarını ayarlayınız;
+- genişliği 750px olsun
+- margin: 0 auto olsun
+- display: block olsun */
+  width: 750px;
+  margin: 0 auto;
+  display: block;
+}
+
+header nav {
+  display: flex;
+  column-gap: 10px;
+  justify-content: center; /* Navigasyonu ortalamak Figma'da genelde daha iyi durur */
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+header nav a {
+  border: 1px solid lightgray;
+  padding: 15px 20px;
+  display: inline-block;
+  border-radius: 20px;
+  text-decoration: none;
+  min-width: 100px; /* %10 yerine daha stabil bir görünüm sağlar */
+  /* 10. arka plan rengi #e79947, yazıları beyaz ve ortalı olsun */
+  background-color: #e79947;
+  color: white !important; /* Universal selector'ı ezmek için */
+  text-align: center;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  background: #3c373b; /* Hover durumunda yazı rengine uyum */
+  color: white !important;
+}
+
+.iletisim-section {
+  /* 11. aşağıdaki kenarlık 1px kalınlığında çizgi çizgi (dashed) olsun */
+  padding: 20px 0;
+  border-bottom: 1px dashed #3c373b; /* Beyaz zeminde beyaz çizgi görünmez, bu yüzden koyu renk tercih edildi */
+}
+
+.iletisim-section p {
+  padding: 5px 10px;
+}
+
+footer {
+  width: 100%;
+  background: #e79947;
+  border-top: 1px dashed #3c373b;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer a {
+  margin: 0 10px;
+  color: #3c373b;
+  text-decoration: underline;
+}
+
+footer .copyright {
+  margin-top: 15px;
+  color: #3c373b;
+}
